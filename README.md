@@ -35,4 +35,4 @@ Tai statinis HTML, CSS ir JavaScript prototipas. Norint peržiūrėti lokaliai, 
 
 ## Nuotraukų šaltiniai
 
-Naudotų nuotraukų tiesioginės nuorodos pateiktos faile [IMAGE-SOURCES.md](IMAGE-SOURCES.md).
+Visų svetainėje naudojamų skaitmeninio meno kūrinių kilmė ir failų sąrašas pateikti faile [IMAGE-SOURCES.md](IMAGE-SOURCES.md). Visi šeši vaizdai sukurti specialiai šiam demonstraciniam projektui.

@@ -1,14 +1,14 @@
-# Nuotraukų šaltiniai
+# Nuotraukų ir skaitmeninių kūrinių šaltiniai
 
-Šiame projekte naudojamos nuotraukos pateikiamos iš Unsplash vaizdų CDN. Žemiau pateiktos tiesioginės nuorodos į konkrečius vaizdo failus, kurie naudojami `app.js` menininkų kortelėse.
+Visi svetainėje naudojami vizualai yra originalūs skaitmeninio meno pavyzdžiai, sugeneruoti naudojant OpenAI vaizdų generavimo įrankį specialiai šiam demonstraciniam projektui. Jie nėra paimti iš Unsplash ar kitų išorinių nuotraukų katalogų.
 
-| Menininkas / kortelė | Tiesioginė nuotraukos nuoroda |
-|---|---|
-| Mila Petrova | https://images.unsplash.com/photo-1579783902614-a3fb3927b6a5?w=900 |
-| Alex Morgan | https://images.unsplash.com/photo-1541961017774-22349e4a1262?w=900 |
-| Sofia Chen | https://images.unsplash.com/photo-1577083552431-6e5fd01aa342?w=900 |
-| Noah Williams | https://images.unsplash.com/photo-1578301978693-85fa9c0320b9?w=900 |
-| Emma Laurent | https://images.unsplash.com/photo-1579783901586-d88db74b4fe4?w=900 |
-| Kai Rivera | https://images.unsplash.com/photo-1577083552431-6e5fd01aa342?w=900 |
+| Menininkas | Kūrinio aprašymas | Projekto failas |
+|---|---|---|
+| Mila Petrova | Fantazijos portretas su rausvais plaukais ir žiedais. | `assets/mila-petrova.png` |
+| Alex Morgan | Futuristinis neoninis miesto peizažas. | `assets/alex-morgan.png` |
+| Sofia Chen | Minimalistinis geometrinis skaitmeninis portretas. | `assets/sofia-chen.png` |
+| Noah Williams | Pikselių meno fantazijos peizažas su kriokliu. | `assets/noah-williams.png` |
+| Emma Laurent | Pastelinė abstrakti 3D kompozicija. | `assets/emma-laurent.png` |
+| Kai Rivera | Anime / fantasy personažo portretas su drugeliais. | `assets/kai-rivera.png` |
 
-**Pastaba:** Sofia Chen ir Kai Rivera kortelėse naudojamas tas pats vaizdo failas. Nuorodos veda tiesiai į projekte įkeltus vaizdus; nuotraukų failai nėra saugomi pačioje repozitorijoje.
+Kiekvienas failas naudojamas menininkų kortelėse visuose puslapiuose, kuriuose rodomos menininkų kortelės, įskaitant „Atrasti“, „Menininkai“, „Išsaugoti“ ir „Nuotraukų šaltiniai“.
