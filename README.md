@@ -36,3 +36,8 @@ Tai statinis HTML, CSS ir JavaScript prototipas. Norint peržiūrėti lokaliai, 
 ## Nuotraukų šaltiniai
 
 Visų svetainėje naudojamų skaitmeninio meno kūrinių kilmė ir failų sąrašas pateikti faile [IMAGE-SOURCES.md](IMAGE-SOURCES.md). Visi šeši vaizdai sukurti specialiai šiam demonstraciniam projektui.
+
+
+## Nuotraukų ir kūrinių šaltiniai
+
+Visų svetainėje naudojamų meno kūrinių autoriai, licencijos ir originalios nuorodos pateikti `IMAGE-SOURCES.md` faile ir svetainės „Nuotraukų šaltiniai“ puslapyje. Kainos bei reitingai yra demonstraciniai.
